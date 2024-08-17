@@ -25,22 +25,42 @@
             <li><a href="turi.html">Туры</a></li>
             <li><a href="">Галерея</a></li>
             <li><a href="">Видео</a></li>
-            <li><a href="" style="color: rgb(255, 106, 111);">Контакты</a></li>
+            <li><a href="kontakt.html" style="color: rgb(255, 106, 111);">Контакты</a></li>
         </ul>
         <div class="contact">
             <div class="tel">
-                <h4><a href="tel: +998973064441">+(998)97 306-44-41</a></h4>
-                <h4><a href="tel: +998973064441">+(998)00 000-00-00</a></h4>
+                <h4><a href="tel: +998909940211"><i class="fa fa-phone" aria-hidden="true"></i> +998(90) 994-02-11</a>
+                    <i onclick="document.getElementById('down').classList.toggle('show');" id="tel"
+                        class="fa fa-chevron-down" aria-hidden="true"></i>
+                </h4>
+                <div class="down" id="down">
+                    <div class="drop">
+                        <h1>Контактная информация</h1>
+                    </div>
+                    <div class="drop">
+                        <p>Звоните по номеру:</p>
+                        <h4><a href="tel: +998909940211"><i style="font-size: 25px;" class="fa fa-phone" aria-hidden="true"></i> +998(90) 994-02-11</a></h4>
+                        <h4><a href="tel: +998998720229"><i style="font-size: 25px;" class="fa fa-phone" aria-hidden="true"></i> +998(99) 872-02-29</a></h4>
+                        <h4><a href="tel: +998712357906"><i style="font-size: 25px;" class="fa fa-phone" aria-hidden="true"></i> +998(71) 235-79-06</a></h4>
+                    </div>
+                    <div class="drop">
+                        <p>Для писем и предложений</p>
+                        <a class="gmail"
+                            href="https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fmail.google.com%2Fmail%2F&ifkv=Ab5oB3r-rJghrWGuz03u9j6XMf7U-lSop2vs3NJ1QD2L0iydOPBZwTJqAUHCqXv94T_qJgJRqV-NQA&rip=1&sacu=1&service=mail&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-987721400%3A1723878073996051&ddm=0">bontraveluz@gmail.com</a>
+                    </div>
+                    <div class="drop">
+                        <p>Мы находимся по адресу:</p>
+                        <p style="font-weight: bold;">Узбекистан, 100035, Ташкент, Юнусабадский район, ул. НИЁЗБЕК ЙУЛИ,
+                            1/6, офис 11</p>
+                    </div>
+                </div>
             </div>
             <div class="sotSet">
                 <a href="">
-                    <img class="images1" src="svg/telegram.svg" alt="Error">
+                    <i class="fa fa-telegram fa-lg" aria-hidden="true"></i>
                 </a>
                 <a href="">
-                    <img class="images2" src="svg/instagram.svg" alt="Error">
-                </a>
-                <a href="">
-                    <img class="images3" src="svg/youtube.svg" alt="Error">
+                    <i class="fa fa-instagram fa-lg" aria-hidden="true"></i>
                 </a>
             </div>
         </div>
@@ -54,16 +74,19 @@
         <a href="turi.html">Туры</a>
         <a href="#">Галерея</a>
         <a href="#">Видео</a>
-        <a href="#">Контакты</a>
+        <a href="kontakt.html">Контакты</a>
         <div class="leftContact">
-            <h3>+(998)97 306-44-41</h3>
-            <h3>+998(00)000 00 00</h3>
-            <a href="">test@gmail.com</a>
-            <i class="fa fa-telegram fa-lg" aria-hidden="true"></i>
-            <i class="fa fa-instagram fa-lg" aria-hidden="true"></i>
-            <i class="fa fa-youtube-play fa-lg" aria-hidden="true"></i>
-            <p style="margin-top: 20px;">Адрес офиса:</p>
-            <h4>г. Бухара, проспект, дом</h4>
+            <h3><a href="tel: +998909940211">+998(90) 994-02-11</a></h3>
+            <h3><a href="tel: +998998720229">+998(99) 872-02-29</a></h3>
+            <h3><a href="tel: +998712357906">+998(71) 235-79-06</a></h3>
+            <a
+                href="https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fmail.google.com%2Fmail%2F&ifkv=Ab5oB3r-rJghrWGuz03u9j6XMf7U-lSop2vs3NJ1QD2L0iydOPBZwTJqAUHCqXv94T_qJgJRqV-NQA&rip=1&sacu=1&service=mail&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-987721400%3A1723878073996051&ddm=0">bontraveluz@gmail.com</a>
+            <div class="leftContact2">
+                <i class="fa fa-telegram fa-lg" aria-hidden="true"></i>
+                <i class="fa fa-instagram fa-lg" aria-hidden="true"></i>
+                <p style="margin-top: 20px;">Адрес офиса:</p>
+                <h4>Узбекистан, 100035, Ташкент, Юнусабадский район, ул. НИЁЗБЕК ЙУЛИ, 1/6, офис 11</h4>
+            </div>
         </div>
     </div>
     <!-- -------------------------------------------- Header ------------------------------------------------ -->
@@ -113,33 +136,28 @@
             <div class="box1">
                 <h1>Контакты</h1>
                 <div class="kontentTel">
-                    <h2>+(998)97 306-44-41</h2>
+                    <div class="boxKontakt">
+                        <h3><a href="tel: +998909940211">+998(90) 994-02-11</a></h3>
+                        <h3><a href="tel: +998998720229">+998(99) 872-02-29</a></h3>
+                        <h3><a href="tel: +998712357906">+998(71) 235-79-06</a></h3>
+                    </div>
                     <a href="">
                         <img class="images1" src="svg/telegram.svg" alt="Error">
                     </a>
                     <a href="">
                         <img class="images2" src="svg/instagram.svg" alt="Error">
                     </a>
-                    <a href="">
-                        <img class="images3" src="svg/youtube.svg" alt="Error">
-                    </a>
                 </div>
                 <p>Пн — Сб с 11:00 до 21:00</p>
                 <p>Вс — Выходной</p>
-                <p>г. Бухара, ул. , дом 0, корп 0, офис 0</p>
-                <p><a href="">mail@company.ru</a></p>
+                <p style="color: #333;">Узбекистан, 100035, Ташкент, Юнусабадский район, ул. НИЁЗБЕК ЙУЛИ, 1/6, офис 11
+                </p>
+                <p><a style="color: royalblue;"
+                        href="https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fmail.google.com%2Fmail%2F&ifkv=Ab5oB3r-rJghrWGuz03u9j6XMf7U-lSop2vs3NJ1QD2L0iydOPBZwTJqAUHCqXv94T_qJgJRqV-NQA&rip=1&sacu=1&service=mail&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-987721400%3A1723878073996051&ddm=0">bontraveluz@gmail.com</a>
+                </p>
             </div>
             <div class="box2">
-                <div style="position:relative;overflow:hidden; height: 100%;">
-                    <a href="https://yandex.uz/maps/10335/tashkent/?utm_medium=mapframe&utm_source=maps"
-                        style="color:#eee;font-size:12px;position:absolute;top:0px;">Ташкент</a><a
-                        href="https://yandex.uz/maps/10335/tashkent/house/YkAYdAFkSEUHQFprfX54cntiYA==/?ll=69.263737%2C41.294142&utm_medium=mapframe&utm_source=maps&z=18.67"
-                        style="color:#eee;font-size:12px;position:absolute;top:14px;">Улица Шота Руставели, 18 —
-                        Яндекс Карты
-                    </a>
-                    <iframe src="https://yandex.uz/map-widget/v1/-/CCUNjOWTsA" width="760" height="100%" frameborder="1"
-                        allowfullscreen="true" style="position:relative;"></iframe>
-                </div>
+                <div id="map" style="width: 600px; height: 400px"></div>
             </div>
         </div>
     </section>
@@ -158,16 +176,17 @@
     </section>
     <!-- -------------------------------------------- Footer ------------------------------------------------ -->
     <footer>
-        <h1>Мы всегда на связи</h1>
-        <p>Телефон горячей линии:</p>
-        <h2>+998(94)320 94 99</h2>
-        <h2>+998(94)320 94 99</h2>
-        <a href="">test@gmail.com</a>
-        <i class="fa fa-telegram fa-lg" aria-hidden="true"></i>
-        <i class="fa fa-instagram fa-lg" aria-hidden="true"></i>
-        <i class="fa fa-youtube-play fa-lg" aria-hidden="true"></i>
-        <p style="margin-top: 20px;">Адрес офиса:</p>
-        <h3>г. Бухара, проспект, дом</h3>
+            <h1>Мы всегда на связи</h1>
+            <p>Телефон горячей линии:</p>
+            <h2><a href="tel: +998909940211">+998(90) 994-02-11</a></h2>
+            <h2><a href="tel: +998998720229">+998(99) 872-02-29</a></h2>
+            <h2><a href="tel: +998712357906">+998(71) 235-79-06</a></h2>
+            <a
+            href="https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fmail.google.com%2Fmail%2F&ifkv=Ab5oB3r-rJghrWGuz03u9j6XMf7U-lSop2vs3NJ1QD2L0iydOPBZwTJqAUHCqXv94T_qJgJRqV-NQA&rip=1&sacu=1&service=mail&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-987721400%3A1723878073996051&ddm=0">bontraveluz@gmail.com</a>
+            <i class="fa fa-telegram fa-lg" aria-hidden="true"></i>
+            <i class="fa fa-instagram fa-lg" aria-hidden="true"></i>
+            <p style="margin-top: 20px;">Адрес офиса:</p>
+            <h3>Узбекистан, 100035, Ташкент, Юнусабадский район, ул. НИЁЗБЕК ЙУЛИ, 1/6, офис 11</h3>
     </footer>
     <script>
         var header1 = new Typed('#header1', {
@@ -224,6 +243,39 @@
             backDelay: 3000,
             loop: true
         });
+    </script>
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=ваш API-ключ&lang=ru_RU"></script>
+    <script type="text/javascript">
+        ymaps.ready(init);
+        function init() {
+            var myMap = new ymaps.Map("map", {
+                center: [41.324750, 69.285998],
+                zoom: 18
+            });
+            let placemark = new ymaps.Placemark([41.324750, 69.285998], {
+                balloonContentHeader: 'Aziz shokh',
+                balloonContentBody: '(90)9940211',
+                balloonContentFooter: '998720229'
+            }, {
+
+            })
+            let placemark1 = new ymaps.Placemark([41.324750, 69.285998], {
+                balloonContent: `
+                    <div class='balloon'>
+                      <p>Aziz shokh</p>
+                        <a href="tel: +998909940211">(90)9940211</a>
+                        <p><a href="tel: +998998720229">(99)8720229</a></p>
+                        <p><a href="tel: +998712357906">(71)2357906</a></p>
+                    </div>
+                `
+            }, {
+
+            })
+            // myMap.geoObjects.add(placemark)
+            myMap.geoObjects.add(placemark1)
+            placemark1.balloon.open();
+
+        }
     </script>
     <script src="script.js"></script>
 </body>
