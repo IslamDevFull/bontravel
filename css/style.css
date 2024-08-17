@@ -8,6 +8,53 @@
 
 body {
     height: 2000px;
+    top: 0 !important;
+}
+
+/* ********************************************** Translate ***********************************************************/
+.skiptranslate {
+    display: none;
+    height: 0;
+}
+
+.translate {
+    display: flex;
+    gap: 20px;
+}   
+.translate2 {
+    background-color: rgb(255, 255, 255, 0.5);
+    position: absolute;
+    border-radius: 10px;
+    text-align: center;
+    padding: 5px;
+    display: none;
+}
+.translate2 p{
+    padding: 5px;
+    font-weight: bold;
+}
+.translateDrop{
+    display: none;    
+}
+.fa-language{
+    font-size: 30px;
+}
+.translate p {
+    cursor: pointer;
+}
+
+@media screen and (max-width: 1250px) {
+    .translate {
+        gap: 8px;
+    }
+}
+@media screen and (max-width: 1180px) {
+    .translate {
+        display: none;
+    }
+    .translateDrop{
+        display: block;
+    }
 }
 
 /* ********************************************** Menyu ***********************************************************/
@@ -53,10 +100,11 @@ nav ul {
     align-items: center;
 }
 
-.sotSet i{
+.sotSet i {
     color: black;
     font-size: 30px;
 }
+
 nav ul li a {
     padding: 15px;
     text-decoration: none;
@@ -71,25 +119,30 @@ nav ul li a {
     font-size: 20px;
     margin-top: 5px;
 }
-.tel{
+
+.tel {
     display: flex;
     align-items: center;
 }
+
 .tel a {
     text-decoration: none;
     color: #333;
 }
-.tel .fa-phone{
+
+.tel .fa-phone {
     font-size: 30px;
 }
-.tel .fa-chevron-down{
+
+.tel .fa-chevron-down {
     font-size: 18px;
     background-color: rgba(153, 153, 153, 0.4);
     border-radius: 50%;
     padding: 5px;
     cursor: pointer;
 }
-.down{
+
+.down {
     width: 400px;
     height: 370px;
     position: absolute;
@@ -100,26 +153,35 @@ nav ul li a {
     display: none;
     border: 2px solid grey;
 }
-.down p{
+
+.down p {
     color: #555;
     margin-top: 5px;
 }
-.down h1{
+
+.down h1 {
     color: #444;
 }
-.down a{
+
+.down a {
     color: #444;
-    &:hover{color: rgb(255, 106, 111);}
+
+    &:hover {
+        color: rgb(255, 106, 111);
+    }
 }
-.down .drop{
+
+.down .drop {
     padding: 10px;
 }
-.drop .gmail{
+
+.drop .gmail {
     color: rgb(42, 100, 188);
     font-weight: bold;
     text-decoration: underline;
 }
-.show{
+
+.show {
     display: block;
 }
 
@@ -181,15 +243,17 @@ nav ul li a {
 .leftContact {
     margin-top: 50px;
 }
-.leftContact2{
+
+.leftContact2 {
     text-align: center;
 }
+
 .leftContact p {
     color: #818181;
     margin-bottom: 5px;
 }
 
-.leftContact h3 a{
+.leftContact h3 a {
     color: #999;
     font-size: 20px;
     text-decoration: none;
@@ -568,11 +632,12 @@ header {
     background-color: white;
     outline: 2px solid rgb(255, 106, 111);
     color: #555;
+
     &:hover {
         background-color: rgb(255, 106, 111);
         color: white;
     }
-    
+
     &:active {
         margin-top: 10px;
         transition: all 0.1s;
@@ -963,11 +1028,12 @@ header {
     color: #555;
     background-color: white;
     outline: 2px solid rgb(255, 106, 111);
+
     &:hover {
         background-color: rgb(255, 106, 111);
         color: white;
     }
-    
+
     &:active {
         margin-top: 10px;
         transition: all 0.1s;
@@ -1075,6 +1141,7 @@ header {
     .contentBox2 P {
         font-size: 1.4vw;
     }
+
     .content2 h1 {
         font-size: 2.5vw;
     }
@@ -1127,6 +1194,7 @@ header {
         width: 100%;
         height: 40%;
     }
+
     .content2 h1 {
         font-size: 2.7vw;
     }
@@ -1150,6 +1218,7 @@ header {
         width: 340px;
         height: 420px;
     }
+
     .content2 h1 {
         font-size: 3vw;
     }
@@ -1178,6 +1247,7 @@ header {
         width: 300px;
         height: 430px;
     }
+
     .content2 h1 {
         font-size: 3.3vw;
     }
@@ -1196,6 +1266,7 @@ header {
     .contentBox2 P {
         font-size: 2vw;
     }
+
     .content2 h1 {
         font-size: 3.8vw;
     }
@@ -1214,6 +1285,7 @@ header {
     .contentBox2 P {
         font-size: 2.4vw;
     }
+
     .content2 h1 {
         font-size: 5vw;
     }
@@ -1232,6 +1304,7 @@ header {
     .contentBox2 P {
         font-size: 2.6vw;
     }
+
     .content2 h1 {
         font-size: 5.5vw;
     }
@@ -1260,6 +1333,7 @@ header {
     .btnBox2 button {
         padding: 5px 10px;
     }
+
     .content2 h1 {
         font-size: 6vw;
     }
@@ -1318,37 +1392,43 @@ header {
 .kompBox p {
     color: #555;
 }
+
 @media screen and (max-width: 1400px) {
     .kompBoxContainer {
         width: 75%;
     }
-    
+
 }
+
 @media screen and (max-width: 1300px) {
     .kompBoxContainer {
         width: 80%;
     }
-    
+
 }
+
 @media screen and (max-width: 1200px) {
     .kompBoxContainer {
         width: 85%;
     }
-    
+
 }
+
 @media screen and (max-width: 1100px) {
     .kompBoxContainer {
         width: 90%;
     }
-    
+
 }
+
 @media screen and (max-width: 1000px) {
     .kompBoxContainer {
         width: 95%;
         gap: 10px;
     }
-    
+
 }
+
 @media screen and (max-width: 900px) {
     .kompBoxContainer {
         width: 99.5%;
@@ -1356,50 +1436,57 @@ header {
         flex-wrap: wrap;
     }
 }
+
 @media screen and (max-width: 850px) {
-    .kompBox{
+    .kompBox {
         width: 550px;
         height: 300px;
     }
+
     .kompBox h1 {
         margin: 30px 0px;
     }
 }
+
 @media screen and (max-width: 500px) {
     .kompBox h1 {
         font-size: 25px;
         margin: 20px 0px;
     }
-    
+
     .kompBox p {
         font-size: 16px;
     }
 }
+
 @media screen and (max-width: 450px) {
     .kompBox h1 {
         font-size: 20px;
         margin: 10px 0px;
     }
-    
+
     .kompBox p {
         font-size: 16px;
     }
 }
+
 @media screen and (max-width: 400px) {
     .kompBox h1 {
         font-size: 18px;
         margin: 10px 0px;
     }
-    
+
     .kompBox p {
         font-size: 14px;
     }
-    .k1{
+
+    .k1 {
         height: 250px;
     }
 }
+
 /* ****************************************************** Form ************************************************** */
-.form{
+.form {
     margin-top: 50px;
     text-align: center;
     background-image: url(../img/formFon2.jpg);
@@ -1409,29 +1496,34 @@ header {
     background-color: #999;
     padding-top: 20px;
 }
-.form h1{
+
+.form h1 {
     margin: 20px 0px;
     color: white;
     font-size: 30px;
 }
-.form p{
+
+.form p {
     font-size: 20px;
     color: white;
     margin: 20px 0px;
 }
-.formBox{
+
+.formBox {
     height: 400px;
     width: 800px;
     margin: auto;
 }
-.formBox input{
+
+.formBox input {
     padding: 15px;
     width: 49%;
     border: 0px;
     box-shadow: 0px 0px 3px 1px inset gray;
     font-size: 18px;
 }
-.formBox textarea{
+
+.formBox textarea {
     font-size: 18px;
     margin-top: 20px;
     padding: 15px;
@@ -1440,7 +1532,8 @@ header {
     border: 0px;
     box-shadow: 0px 0px 3px 1px inset gray;
 }
-.formBox button{
+
+.formBox button {
     margin-top: 20px;
     border: 0px;
     padding: 15px 30px;
@@ -1448,46 +1541,58 @@ header {
     font-weight: bold;
     color: white;
     font-size: 18px;
-    &:hover{
-        background-color: rgb(255, 106, 111,0.5);
+
+    &:hover {
+        background-color: rgb(255, 106, 111, 0.5);
     }
 }
+
 @media screen and (max-width: 810px) {
-    .formBox{
+    .formBox {
         width: 100%;
     }
-    .form{
+
+    .form {
         background-size: 120% 120%;
     }
 }
+
 @media screen and (max-width: 550px) {
-    .form h1{
+    .form h1 {
         font-size: 25px;
     }
-    .form p{
+
+    .form p {
         font-size: 15px;
     }
-    .formBox input{
+
+    .formBox input {
         font-size: 15px;
     }
-    .formBox textarea{
+
+    .formBox textarea {
         font-size: 15px;
     }
-    .formBox button{
+
+    .formBox button {
         font-size: 15px;
     }
-    .form{
+
+    .form {
         background-size: 200% 100%;
     }
 }
+
 @media screen and (max-width: 420px) {
-    .form h1{
+    .form h1 {
         font-size: 20px;
     }
-    .form{
+
+    .form {
         background-size: 300% 100%;
     }
 }
+
 /* ****************************************************** Footer ************************************************** */
 footer {
     background-image: url(../img/star.jpg);
@@ -1503,7 +1608,7 @@ footer {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-}   
+}
 
 footer h1 {
     margin: 40px 0px;
@@ -1514,7 +1619,7 @@ footer p {
     margin-bottom: 10px;
 }
 
-footer h2 a{
+footer h2 a {
     color: white;
 }
 
@@ -1529,26 +1634,31 @@ footer i {
     color: #999;
     margin-left: 10px;
 }
+
 footer h3 {
     padding: 0px 30px;
 }
-.col-1{
-}
-.col-2{
+
+.col-1 {}
+
+.col-2 {
     width: 600px;
     height: 500px;
     text-align: center;
 }
-.col-2 a{
+
+.col-2 a {
     font-size: 15px;
     color: rgb(42, 100, 188);
     margin: 10px 0px;
 }
+
 @media screen and (max-width: 1460px) {
-    .col-1{
+    .col-1 {
         width: 100%;
     }
-    .col-2{
+
+    .col-2 {
         width: 60%;
         margin-top: 50px;
     }
@@ -1562,10 +1672,11 @@ footer h3 {
 }
 
 @media screen and (max-width: 900px) {
-    .col-2{
+    .col-2 {
         height: 400px;
     }
 }
+
 @media screen and (max-width: 800px) {
     footer {
         background-size: 150% 150%;
@@ -1581,21 +1692,25 @@ footer h3 {
         background-repeat: no-repeat;
     }
 }
+
 @media screen and (max-width: 600px) {
     footer {
         background-size: 300% 200%;
         background-repeat: no-repeat;
     }
-    .col-2{
+
+    .col-2 {
         height: 350px;
     }
 }
+
 @media screen and (max-width: 500px) {
     footer {
         background-size: 400% 200%;
         background-repeat: no-repeat;
     }
 }
+
 @media screen and (max-width: 400px) {
     footer {
         background-size: 500% 200%;

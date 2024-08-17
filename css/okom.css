@@ -10,6 +10,52 @@ body {
     height: 2000px;
 }
 
+/* ********************************************** Translate ***********************************************************/
+.skiptranslate {
+    display: none;
+    height: 0;
+}
+
+.translate {
+    display: flex;
+    gap: 20px;
+}   
+.translate2 {
+    background-color: rgb(255, 255, 255, 0.5);
+    position: absolute;
+    border-radius: 10px;
+    text-align: center;
+    padding: 5px;
+    display: none;
+}
+.translate2 p{
+    padding: 5px;
+    font-weight: bold;
+}
+.translateDrop{
+    display: none;    
+}
+.fa-language{
+    font-size: 30px;
+}
+.translate p {
+    cursor: pointer;
+}
+
+@media screen and (max-width: 1250px) {
+    .translate {
+        gap: 8px;
+    }
+}
+@media screen and (max-width: 1180px) {
+    .translate {
+        display: none;
+    }
+    .translateDrop{
+        display: block;
+    }
+}
+
 /* ********************************************** Menyu ***********************************************************/
 nav {
     background-color: rgb(255, 255, 255, 0.5);
@@ -537,7 +583,6 @@ header {
 .strelkaTel h2 a{
     text-decoration: none;
     color: #333;
-    /* margin-left: 650px; */
     &:hover{
         color: rgb(255, 106, 111);
     }
@@ -571,6 +616,11 @@ header {
     .flexBox{
         width: 100%;
         height: initial;
+    }
+}
+@media screen and (max-width: 720px) {
+    .strelkaTel{
+        width: 100%;
     }
 }
 /* ****************************************************** Form ************************************************** */

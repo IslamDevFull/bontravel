@@ -16,7 +16,7 @@
     <nav id="nav">
         <div class="logoBox">
             <div class="logo">
-                <img src="img/logo-turr.png" alt="Error">
+                <a href="index.html"><img src="img/logo-turr.png" alt="Error"></a>
             </div>
         </div>
         <ul>
@@ -62,6 +62,18 @@
                 <a href="">
                     <i class="fa fa-instagram fa-lg" aria-hidden="true"></i>
                 </a>
+            </div>
+        </div>
+        <div class="translate">
+            <p data-google-lang="uz">UZ</p>
+            <p data-google-lang="ru">RU</p>
+            <p data-google-lang="en">ENG</p>
+        </div>
+        <div class="translateDrop"><i onclick="document.getElementById('translate2').classList.toggle('show')" class="fa fa-language" aria-hidden="true"></i>
+            <div class="translate2" id="translate2">
+                <p data-google-lang="uz">UZ</p>
+                <p data-google-lang="ru">RU</p>
+                <p data-google-lang="en">ENG</p>
             </div>
         </div>
         <span class="spanchik" onclick="openNav()">&#9776;</span>
@@ -157,7 +169,7 @@
                 </p>
             </div>
             <div class="box2">
-                <div id="map" style="width: 600px; height: 400px"></div>
+                <div id="map" style="width: 100%; height: 100%"></div>
             </div>
         </div>
     </section>
@@ -188,6 +200,9 @@
             <p style="margin-top: 20px;">Адрес офиса:</p>
             <h3>Узбекистан, 100035, Ташкент, Юнусабадский район, ул. НИЁЗБЕК ЙУЛИ, 1/6, офис 11</h3>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/js-cookie@2/src/js.cookie.min.js"></script>
+	<script src="Jquery/google-translate.js"></script>
+	<script src="//translate.google.com/translate_a/element.js?cb=TranslateInit"></script>
     <script>
         var header1 = new Typed('#header1', {
             strings: [
