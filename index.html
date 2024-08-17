@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="font-awesome-4.7.0/css/font-awesome.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="Jquery/typed.min.js"></script>
+    <script src="Jquery/sweetalert2.js"></script>
+    <title>Bontravel</title>
+</head>
+<body>
+    <!-- -------------------------------------------- Menyu ------------------------------------------------ -->
+    <nav id="nav">
+        <div class="logoBox">
+            <div class="logo">
+                <img src="img/logo-turr.png" alt="Error">
+            </div>
+        </div>
+        <ul>
+            <li><a href="index.html" style="color: rgb(255, 106, 111);">Главная</a></li>
+            <li><a href="okom.html">О компании</a></li>
+            <li><a href="turi.html">Туры</a></li>
+            <li><a href="">Галерея</a></li>
+            <li><a href="">Видео</a></li>
+            <li><a href="kontakt.html">Контакты</a></li>
+        </ul>
+        <div class="contact">
+            <div class="tel">
+                <h4><a href="tel: +998973064441">+(998)97 306-44-41</a></h4>
+                <h4><a href="tel: +998973064441">+(998)00 000-00-00</a></h4>
+            </div>
+            <div class="sotSet">
+                <a href="">
+                    <img class="images1" src="svg/telegram.svg" alt="Error">
+                </a>
+                <a href="">
+                    <img class="images2" src="svg/instagram.svg" alt="Error">
+                </a>
+                <a href="">
+                    <img class="images3" src="svg/youtube.svg" alt="Error">
+                </a>
+            </div>
+        </div>
+        <span class="spanchik" onclick="openNav()">&#9776;</span>
+    </nav>
+    <!-- -------------------------------------------- Menyu left drop ------------------------------------------------ -->
+    <div id="mySidenav" class="sidenav">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <a href="index.html">Главная</a>
+        <a href="okom.html">О компании</a>
+        <a href="turi.html">Туры</a>
+        <a href="#">Галерея</a>
+        <a href="#">Видео</a>
+        <a href="kontakt.html">Контакты</a>
+        <div class="leftContact">
+            <h3>+(998)97 306-44-41</h3>
+            <h3>+998(00)000 00 00</h3>
+            <a href="">test@gmail.com</a>
+            <i class="fa fa-telegram fa-lg" aria-hidden="true"></i>
+            <i class="fa fa-instagram fa-lg" aria-hidden="true"></i>
+            <i class="fa fa-youtube-play fa-lg" aria-hidden="true"></i>
+            <p style="margin-top: 20px;">Адрес офиса:</p>
+            <h4>г. Бухара, проспект, дом</h4>
+        </div>
+    </div>
+    <!-- -------------------------------------------- Header ------------------------------------------------ -->
+    <header>
+        <div class="slide">
+            <div class="slideshow-container">
+                <div class="mySlides fade" style="background-image: url(img/Uzbekistan-2_0.jpg);">
+                    <div class="text">
+                        <h2>Бухара</h2>
+                        <p>
+                            <b id="header1"></b>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mySlides fade" style="background-image: url(img/IMG_8072.jpg);">
+                    <div class="text">
+                        <h2>Бухара</h2>
+                        <p>
+                            <b id="header2"></b>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mySlides fade" style="background-image: url(img/Samarkand-1_0.jpg);">
+                    <div class="text">
+                        <h2>Самарканд</h2>
+                        <p>
+                            <b id="header3"></b>
+                        </p>
+                    </div>
+                </div>
+
+                <div style="text-align:center; margin-top: -30px;">
+                    <span class="dot" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                </div>
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+            </div>
+        </div>
+    </header>
+    <!-- -------------------------------------------- Content ------------------------------------------------ -->
+    <section class="content">
+        <h1>Самые популярные туры</h1>
+        <div class="flexBox">
+            <div class="contentBox">
+                <div class="imgBox i1"></div>
+                <h2>Туры по Узбекистану</h2>
+                <h3>Туры : <b id="typed"></b></h3>
+                <p>
+                    Мы предлагаем различные программы туров по городам Узбекистана,
+                    Если вы ищете тур в Узбекистан, то в нашей компании вы его точно найдете по лучшим ценам.
+                </p>
+                <div class="btnBox">
+                    <button>Подробнее</button>
+                </div>
+            </div>
+            <div class="contentBox">
+                <div class="imgBox i2"></div>
+                <h2>Транспортные услуги по Узбекистану.</h2>
+                <h3>Аренда : <b id="typed1"></b></h3>
+                <p>
+                    Мы осуществляет пассажирские перевозки по городу Бухара и
+                    всему Узбекистану. В автопарке компании имеется широкий ряд автотранспорта для комфортной поездки по
+                    городу и для длительных поездок.
+                </p>
+                <div class="btnBox">
+                    <button>Подробнее</button>
+                </div>
+            </div>
+            <div class="contentBox">
+                <div class="imgBox i3"></div>
+                <h2>Туры по миру</h2>
+                <h3>Туры : <b id="typed2"></b></h3>
+                <p>
+                    Путешествия — это отдых, это стиль жизни. Путешествия дают ни с чем не сравнимое чувство свободы и
+                    силы,
+                    учат преодолевать себя, быть в гармонии с окружающим миром. Захватывающие дух пейзажи, новые
+                    впечатления
+                </p>
+                <div class="btnBox">
+                    <button>Подробнее</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- -------------------------------------------- Content1 ------------------------------------------------ -->
+    <section class="content2">
+        <h1>Туры по узбекистану</h1>
+        <p>Классические туры по Узбекистану.</p>
+        <div class="flexBox2">
+            <div class="contentBox2">
+                <div class="imgBox2 i1"></div>
+                <h2>Самарканд</h2>
+                <p>
+                    Самарканд — один из самых красивых городов Узбекистана. Величественная архитектура завораживает
+                    туристов с первого взгляда. Знакомьтесь с одной из жемчужин Востока. Самарканд — один из древнейших
+                    городов мира. История этого узбекского города насчитывает более 2750 лет, что делает его ровесником
+                    Рима и Афин.
+                </p>
+                <div class="btnBox2">
+                    <button>Подробнее</button>
+                </div>
+            </div>
+            <div class="contentBox2">
+                <div class="imgBox2 i2"></div>
+                <h2>Бухара.</h2>
+                <p>
+                    Узбекистан славится своими древними городами. И один из таких древнейших и прекрасных городов —
+                    Бухара. Почти три тысячи лет стоит город на этой земле. История города очень интересна и
+                    увлекательна, полна тайн и легенд. В Бухаре находятся большое количество всемирно известных
+                    уникальных достопримечательностей.
+                </p>
+                <div class="btnBox2">
+                    <button>Подробнее</button>
+                </div>
+            </div>
+            <div class="contentBox2">
+                <div class="imgBox2 i3"></div>
+                <h2>Ташкент</h2>
+                <p>
+                    Столицу Узбекистана Ташкент называют звездой Востока. В нем переплелись современная культура и
+                    древняя история. Прогуливаясь по
+                    узким улочкам старого города увидите глиняные дома, построенные в XIX веке. Здесь царит особенная
+                    атмосфера, а местные жители готовят плов и самсу прямо на улице.
+                </p>
+                <div class="btnBox2">
+                    <button>Подробнее</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- -------------------------------------------- O kompanie ------------------------------------------------ -->
+    <section class="komp">
+        <h1>О нашей компании</h1>
+        <div class="kompBoxContainer">
+            <div class="kompBox k1" style="background-image: url(img/tursPage.jpg);"></div>
+            <div class="kompBox">
+                <h1>Доступный туризм в любую точку мира!</h1>
+                <p>
+                    Туристическое агентство Bontravel представлено на рынке международного туризма с 2003 года. За
+                    прошедшее время агентством разработан и успешно реализуется целый ряд увлекательных групповых и
+                    индивидуальных туров в Узбекистан, Киргизию, Туркменистан, Таджикистан, Казахстан, Грузию,
+                    Азербайджан, Армению и Китай. Компанией приобретён большой опыт работы в индустрии туризма,
+                    установлены проверенные временем партнерские связи с целым рядом туроператоров в странах Закавказья,
+                    Западной Европы и Северной Америки.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- -------------------------------------------- Form ------------------------------------------------ -->
+     <section class="form">
+        <h1>Мы поможем вам подобрать тур</h1>
+        <p>В течении 10 минут, наш менеджер свяжется с Вами</p>
+        <div class="formBox">
+            <form action="">
+                <input type="text" placeholder="*Ваше имя :">
+                <input type="number" placeholder="*Телефон :">
+                <textarea placeholder="Комментарии :"></textarea>
+                <button>ОТПРАВИТЬ</button>
+            </form>
+        </div>
+    </section>
+    <!-- -------------------------------------------- Footer ------------------------------------------------ -->
+    <footer>
+        <h1>Мы всегда на связи</h1>
+        <p>Телефон горячей линии:</p>
+        <h2>+998(94)320 94 99</h2>
+        <h2>+998(94)320 94 99</h2>
+        <a href="">test@gmail.com</a>
+        <i class="fa fa-telegram fa-lg" aria-hidden="true"></i>
+        <i class="fa fa-instagram fa-lg" aria-hidden="true"></i>
+        <i class="fa fa-youtube-play fa-lg" aria-hidden="true"></i>
+        <p style="margin-top: 20px;">Адрес офиса:</p>
+        <h3>г. Бухара, проспект, дом</h3>
+    </footer>
+    <script>
+        var header1 = new Typed('#header1', {
+            strings: [
+                `Мусульманское учебное и религиозно-просветительское заведение XVI века, расположенное в
+                Бухаре. Включено в список объектов всемирного наследия ЮНЕСКО.
+                Медресе — часть архитектурного ансамбля Пои-Калян, в который входят три сооружения —
+                медресе,`
+            ],
+            typeSpeed: 20,
+            loop: false
+        });
+        var header2 = new Typed('#header2', {
+            strings: [
+                `Бухара — самый почитаемый из городов Cредней Азии. Это пятый по величине город Узбекистана,
+                населенный в основном таджиками. Если вы решите выбрать лишь одно место на древнем Шелковом
+                пути,
+                пусть это будет вершина минарета мечети Калян, откуда можно взглянуть на потрясающий город с
+                постройками приглушенного,
+                как и все в пустыне, цвета, с изящными голубыми куполами.`
+            ],
+            typeSpeed: 20,
+            loop: false
+        });
+        var header3 = new Typed('#header3', {
+            strings: [
+                `Третий по численности населения город Узбекистана,
+                Город расположен на высоте около 720 метров над уровнем моря. Исторический центр города —
+                площадь и ансамбль Регистан.
+                В 2001 году город и его исторические архитектурные и археологические памятники были внесены
+                в список Всемирного наследия ЮНЕСКО под названием «Самарканд — перекрёсток культур».`
+            ],
+            typeSpeed: 20,
+            loop: false
+        });
+        var typed = new Typed('#typed', {
+            strings: ['Ташкент', 'Самарканд', 'Бухара'],
+            typeSpeed: 50,
+            backSpeed: 50,
+            backDelay: 3000,
+            loop: true
+        });
+        var typed1 = new Typed('#typed1', {
+            strings: ['Автобусов', 'Микроавтобусов', 'Минивэнов',],
+            typeSpeed: 50,
+            backSpeed: 50,
+            backDelay: 3000,
+            loop: true
+        });
+        var typed2 = new Typed('#typed2', {
+            strings: ['Европа', 'Турция', 'Египет', 'Узбекистан'],
+            typeSpeed: 50,
+            backSpeed: 50,
+            backDelay: 3000,
+            loop: true
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

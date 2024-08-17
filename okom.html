@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="font-awesome-4.7.0/css/font-awesome.css">
+    <link rel="stylesheet" href="css/okom.css">
+    <script src="Jquery/sweetalert2.js"></script>
+    <script src="Jquery/typed.min.js"></script>
+    <title>Bontravel</title>
+</head>
+
+<body>
+    <!-- -------------------------------------------- Menyu ------------------------------------------------ -->
+    <nav id="nav">
+        <div class="logoBox">
+            <div class="logo">
+                <img src="img/logo-turr.png" alt="Error">
+            </div>
+        </div>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="" style="color: rgb(255, 106, 111);">О компании</a></li>
+            <li><a href="turi.html">Туры</a></li>
+            <li><a href="">Галерея</a></li>
+            <li><a href="">Видео</a></li>
+            <li><a href="kontakt.html">Контакты</a></li>
+        </ul>
+        <div class="contact">
+            <div class="tel">
+                <h4><a href="tel: +998973064441">+(998)97 306-44-41</a></h4>
+                <h4><a href="tel: +998973064441">+(998)00 000-00-00</a></h4>
+            </div>
+            <div class="sotSet">
+                <a href="">
+                    <img class="images1" src="svg/telegram.svg" alt="Error">
+                </a>
+                <a href="">
+                    <img class="images2" src="svg/instagram.svg" alt="Error">
+                </a>
+                <a href="">
+                    <img class="images3" src="svg/youtube.svg" alt="Error">
+                </a>
+            </div>
+        </div>
+        <span class="spanchik" onclick="openNav()">&#9776;</span>
+    </nav>
+    <!-- -------------------------------------------- Menyu left drop ------------------------------------------------ -->
+    <div id="mySidenav" class="sidenav">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <a href="index.html">Главная</a>
+        <a href="#">О компании</a>
+        <a href="turi.html">Туры</a>
+        <a href="#">Галерея</a>
+        <a href="#">Видео</a>
+        <a href="kontakt.html">Контакты</a>
+        <div class="leftContact">
+            <h3>+(998)97 306-44-41</h3>
+            <h3>+998(00)000 00 00</h3>
+            <a href="">test@gmail.com</a>
+            <i class="fa fa-telegram fa-lg" aria-hidden="true"></i>
+            <i class="fa fa-instagram fa-lg" aria-hidden="true"></i>
+            <i class="fa fa-youtube-play fa-lg" aria-hidden="true"></i>
+            <p style="margin-top: 20px;">Адрес офиса:</p>
+            <h4>г. Бухара, проспект, дом</h4>
+        </div>
+    </div>
+    <!-- -------------------------------------------- Header ------------------------------------------------ -->
+    <header>
+        <div class="slide">
+            <div class="slideshow-container">
+                <div class="mySlides fade" style="background-image: url(img/Uzbekistan-2_0.jpg);">
+                    <div class="text">
+                        <h2>Бухара</h2>
+                        <p>
+                            <b id="header1"></b>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mySlides fade" style="background-image: url(img/IMG_8072.jpg);">
+                    <div class="text">
+                        <h2>Бухара</h2>
+                        <p>
+                            <b id="header2"></b>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mySlides fade" style="background-image: url(img/Samarkand-1_0.jpg);">
+                    <div class="text">
+                        <h2>Самарканд</h2>
+                        <p>
+                            <b id="header3"></b>
+                        </p>
+                    </div>
+                </div>
+
+                <div style="text-align:center; margin-top: -30px;">
+                    <span class="dot" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                </div>
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+            </div>
+        </div>
+    </header>
+    <!-- -------------------------------------------- Content ------------------------------------------------ -->
+    <section class="content">
+        <div class="flexBox">
+            <h1>О компании</h1>
+            <p>Вас приветствует компания "Bontravel" !</p>
+            <p>
+                "Bontravel" - динамично развивающаяся компания в области/сфере Туристическое агентство.
+            </p>
+            <p>Мы рады предложить вам широкий спектр услуг по Туры по самым выгодным ценам.</p>
+            <p>Вот уже 5 лет наша компания занимает уверенные позиции на рынке и предоставляет только самые современные
+                решения, позволяя нашим клиентам делать заказы через сайт.</p>
+            <p>За годы успешной работы компания "Bontravel" приобрела бесценный опыт, о чем свидетельствуют лестные
+                отзывы наших клиентов.</p>
+            <p>В случае если у Вас возникли вопросы при оформлении заказа, Вы всегда можете обратиться в наш справочный
+                центр по телефону <b><a href="tel: +998973064441">+(998)97 306-44-41</a></b> или воспользовавшись
+                онлайн-консультантом на сайте.</p>
+        </div>
+    </section>
+    <!-- -------------------------------------------- Form ------------------------------------------------ -->
+    <section class="form">
+        <h1>Мы поможем вам подобрать тур</h1>
+        <p>В течении 10 минут, наш менеджер свяжется с Вами</p>
+        <div class="formBox">
+            <form action="">
+                <input type="text" placeholder="*Ваше имя :">
+                <input type="number" placeholder="*Телефон :">
+                <textarea placeholder="Комментарии :"></textarea>
+                <button>ОТПРАВИТЬ</button>
+            </form>
+        </div>
+    </section>
+    <!-- -------------------------------------------- Footer ------------------------------------------------ -->
+    <footer>
+        <h1>Мы всегда на связи</h1>
+        <p>Телефон горячей линии:</p>
+        <h2>+998(94)320 94 99</h2>
+        <h2>+998(94)320 94 99</h2>
+        <a href="">test@gmail.com</a>
+        <i class="fa fa-telegram fa-lg" aria-hidden="true"></i>
+        <i class="fa fa-instagram fa-lg" aria-hidden="true"></i>
+        <i class="fa fa-youtube-play fa-lg" aria-hidden="true"></i>
+        <p style="margin-top: 20px;">Адрес офиса:</p>
+        <h3>г. Бухара, проспект, дом</h3>
+    </footer>
+    <script>
+        var header1 = new Typed('#header1', {
+            strings: [
+                `Мусульманское учебное и религиозно-просветительское заведение XVI века, расположенное в
+                Бухаре. Включено в список объектов всемирного наследия ЮНЕСКО.
+                Медресе — часть архитектурного ансамбля Пои-Калян, в который входят три сооружения —
+                медресе,`
+            ],
+            typeSpeed: 20,
+            loop: false
+        });
+        var header2 = new Typed('#header2', {
+            strings: [
+                `Бухара — самый почитаемый из городов Cредней Азии. Это пятый по величине город Узбекистана,
+                населенный в основном таджиками. Если вы решите выбрать лишь одно место на древнем Шелковом
+                пути,
+                пусть это будет вершина минарета мечети Калян, откуда можно взглянуть на потрясающий город с
+                постройками приглушенного,
+                как и все в пустыне, цвета, с изящными голубыми куполами.`
+            ],
+            typeSpeed: 20,
+            loop: false
+        });
+        var header3 = new Typed('#header3', {
+            strings: [
+                `Третий по численности населения город Узбекистана,
+                Город расположен на высоте около 720 метров над уровнем моря. Исторический центр города —
+                площадь и ансамбль Регистан.
+                В 2001 году город и его исторические архитектурные и археологические памятники были внесены
+                в список Всемирного наследия ЮНЕСКО под названием «Самарканд — перекрёсток культур».`
+            ],
+            typeSpeed: 20,
+            loop: false
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

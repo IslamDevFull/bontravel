@@ -1,0 +1,713 @@
+* {
+    font-family: "Lato", sans-serif;
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    transition: all 0.5s;
+}
+
+body {
+    height: 2000px;
+}
+
+/* ********************************************** Menyu ***********************************************************/
+nav {
+    background-color: rgb(255, 255, 255, 0.5);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0px 5px;
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+}
+
+.logoBox {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.contact {
+    display: flex;
+    gap: 50px;
+}
+
+.sotSet {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 5px;
+}
+
+.sotSet .images1 {
+    width: 50px;
+    height: 50px;
+}
+
+.sotSet .images2 {
+    width: 55px;
+    height: 55px;
+}
+
+.sotSet .images3 {
+    width: 50px;
+    height: 50px;
+}
+
+nav ul li a {
+    padding: 15px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    display: block;
+    color: #333;
+}
+
+.tel h4 {
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+.tel a {
+    text-decoration: none;
+    color: #333;
+}
+
+@media screen and (max-width: 1250px) {
+    .contact {
+        gap: 0px;
+    }
+
+}
+
+@media screen and (max-width: 450px) {
+    nav {
+        padding: 0px;
+    }
+
+}
+
+/* ********************************************** Menyu left drop ***********************************************************/
+.spanchik {
+    font-size: 30px;
+    cursor: pointer;
+    display: none;
+}
+
+.sidenav {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: #111;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+}
+
+.sidenav a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+}
+
+.sidenav a:hover {
+    color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+}
+
+.leftContact {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.leftContact p {
+    color: #818181;
+    margin-bottom: 5px;
+}
+
+.leftContact h3 {
+    margin-bottom: 10px;
+    color: #818181;
+}
+
+.leftContact h4 {
+    color: #818181;
+}
+
+.leftContact a {
+    font-size: 20px;
+    color: rgb(42, 188, 98);
+    display: block;
+}
+
+.leftContact i {
+    color: #818181;
+    margin-left: 10px;
+}
+
+@media screen and (max-height: 450px) {
+    .sidenav {
+        padding-top: 15px;
+    }
+
+    .sidenav a {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 1120px) {
+    nav ul {
+        display: none;
+    }
+
+    .spanchik {
+        display: block;
+    }
+
+    .contact {
+        gap: 50px;
+    }
+}
+
+@media screen and (max-width: 615px) {
+    .contact {
+        display: none;
+    }
+}
+
+/* ********************************************** Header Carousel ***********************************************************/
+header {
+    /* outline: 2px solid red; */
+}
+
+.slide {
+    width: 100%;
+    /* outline: 2px solid blue; */
+}
+
+.slideshow-container {
+    /* outline: 2px solid red; */
+    max-width: 100%;
+    position: relative;
+    margin: auto;
+    /* background-color: rgb(67, 68, 92); */
+}
+
+.mySlides {
+    /* outline: 3px solid blue; */
+    width: 100%;
+    display: none;
+    height: 900px;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.prev,
+.next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    margin-top: -22px;
+    padding: 16px;
+    color: black;
+    background-color: rgba(255, 255, 255, 0.5);
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+}
+
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+.prev:hover,
+.next:hover {
+    background-color: rgb(255, 255, 255, 1)
+}
+
+.text {
+    color: #f2f2f2;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 8px 12px;
+    position: absolute;
+    bottom: 50px;
+    right: 150px;
+    border-radius: 30px;
+    width: 600px;
+    height: 220px;
+    /* text-align: center; */
+    /* outline: 2px solid red; */
+    background-color: rgb(51, 51, 51, 0.5);
+}
+
+.text:hover {
+    background-color: rgb(51, 51, 51, 1);
+}
+
+.text h2 {
+    font-size: 2vw;
+}
+
+.text p {
+    font-size: 1vw;
+}
+
+
+.dot {
+    cursor: pointer;
+    height: 5px;
+    width: 40px;
+    margin: 0 2px;
+    background-color: #bbb;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+}
+
+.active,
+.dot:hover {
+    outline: 3px solid green;
+}
+
+.fade {
+    animation-name: fade;
+    animation-duration: 3s;
+}
+
+@keyframes fade {
+    from {
+        opacity: .4
+    }
+
+    to {
+        opacity: 1
+    }
+}
+
+@media screen and (max-width: 1400px) {
+    .mySlides {
+        height: 850px;
+    }
+
+    .text h2 {
+        font-size: 2.2vw;
+    }
+
+    .text p {
+        font-size: 1.3vw;
+    }
+}
+
+@media screen and (max-width: 1300px) {
+    .mySlides {
+        height: 800px;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .mySlides {
+        height: 750px;
+    }
+
+    .text h2 {
+        font-size: 2.4vw;
+    }
+
+    .text p {
+        font-size: 1.4vw;
+    }
+}
+
+@media screen and (max-width: 1100px) {
+    .mySlides {
+        height: 700px;
+    }
+
+    .text {
+        width: 500px;
+        height: 180px;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    .mySlides {
+        height: 650px;
+    }
+
+}
+
+@media screen and (max-width: 900px) {
+    .mySlides {
+        height: 600px;
+    }
+
+    .text h2 {
+        font-size: 2.5vw;
+    }
+
+    .text p {
+        font-size: 1.6vw;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .mySlides {
+        height: 550px;
+    }
+
+    .text {
+        width: 450px;
+        height: 150px;
+        right: 100px;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .mySlides {
+        height: 500px;
+    }
+
+    .text {
+        width: 400px;
+        height: 100px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .mySlides {
+        height: 450px;
+    }
+
+    .text {
+        background-color: rgb(0, 0, 0, 0);
+        width: 100%;
+        text-align: center;
+        right: 0px;
+    }
+}
+
+@media screen and (max-width: 550px) {
+    .mySlides {
+        height: 400px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .mySlides {
+        height: 350px;
+    }
+
+    .text h2 {
+        font-size: 4vw;
+    }
+
+    .text p {
+        font-size: 2vw;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .mySlides {
+        height: 300px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .mySlides {
+        height: 250px;
+    }
+
+    .text {
+        height: 50px;
+        bottom: 50px;
+    }
+
+    .text h2 {
+        font-size: 4.5vw;
+    }
+
+    .text p {
+        font-size: 2.5vw;
+    }
+}
+
+/* ********************************************** Content ***********************************************************/
+.kontact{
+    margin-top: 45px;
+}
+.kontactBox{
+    width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: start;
+    align-content: start;
+} 
+.box1{
+    width: 50%;
+    height: 500px;
+}
+.box2{
+    width: 50%;
+    height: 500px;
+}
+.box1 h1{
+    color: #333;
+    font-size: 40px;
+    margin: 20px 0px;
+}
+.kontentTel h2{
+    color: #333;
+
+}
+.box1 p{
+    color: #555;
+    margin: 30px 0px;
+}
+.kontentTel{
+    display: flex;
+    align-items: center;
+}
+.kontentTel .images1 {
+    width: 40px;
+    height: 40px;
+    margin-left: 5px;
+}
+
+.kontentTel .images2 {
+    width: 45px;
+    height: 45px;
+    margin-left: 5px;
+}
+
+.kontentTel .images3 {
+    margin-left: 5px;
+    width: 40px;
+    height: 40px;
+}
+@media screen and (max-width: 1100px) {
+    .kontactBox{
+        width: 100%;
+    } 
+}
+@media screen and (max-width: 750px) {
+    .kontactBox{
+        flex-wrap: wrap;
+    } 
+    .box1{
+        width: 100%;
+        height: 400px;
+    }
+    .box2{
+        width: 100%;
+        height: 400px;
+    }
+}
+/* ****************************************************** Form ************************************************** */
+.form{
+    margin-top: 50px;
+    text-align: center;
+    background-image: url(../img/formFon2.jpg);
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    background-blend-mode: soft-light;
+    background-color: #999;
+    padding-top: 20px;
+}
+.form h1{
+    margin: 20px 0px;
+    color: white;
+    font-size: 30px;
+}
+.form p{
+    font-size: 20px;
+    color: white;
+    margin: 20px 0px;
+}
+.formBox{
+    height: 400px;
+    width: 800px;
+    margin: auto;
+}
+.formBox input{
+    padding: 15px;
+    width: 49%;
+    border: 0px;
+    box-shadow: 0px 0px 3px 1px inset gray;
+    font-size: 18px;
+}
+.formBox textarea{
+    font-size: 18px;
+    margin-top: 20px;
+    padding: 15px;
+    width: 98%;
+    height: 200px;
+    border: 0px;
+    box-shadow: 0px 0px 3px 1px inset gray;
+}
+.formBox button{
+    margin-top: 20px;
+    border: 0px;
+    padding: 15px 30px;
+    background-color: rgb(255, 106, 111);
+    font-weight: bold;
+    color: white;
+    font-size: 18px;
+    &:hover{
+        background-color: rgb(255, 106, 111,0.5);
+    }
+}
+@media screen and (max-width: 810px) {
+    .formBox{
+        width: 100%;
+    }
+    .form{
+        background-size: 120% 120%;
+    }
+}
+@media screen and (max-width: 550px) {
+    .form h1{
+        font-size: 25px;
+    }
+    .form p{
+        font-size: 15px;
+    }
+    .formBox input{
+        font-size: 15px;
+    }
+    .formBox textarea{
+        font-size: 15px;
+    }
+    .formBox button{
+        font-size: 15px;
+    }
+    .form{
+        background-size: 200% 100%;
+    }
+}
+@media screen and (max-width: 420px) {
+    .form h1{
+        font-size: 20px;
+    }
+    .form{
+        background-size: 300% 100%;
+    }
+}
+/* ****************************************************** Footer ************************************************** */
+footer {
+    background-image: url(../img/star.jpg);
+    background-blend-mode: multiply;
+    background-size: 100% 100%;
+    background-attachment: fixed;
+    background-color: #222;
+    border-top: 2px solid grey;
+    height: 600px;
+    text-align: center;
+    color: white;
+    padding-top: 50px;
+}
+
+footer h1 {
+    margin: 40px 0px;
+}
+
+footer p {
+    color: #999;
+    margin-bottom: 10px;
+}
+
+footer h2 {
+    margin-bottom: 30px;
+}
+
+footer a {
+    margin-bottom: 30px;
+    font-size: 20px;
+    color: rgb(42, 188, 98);
+    display: block;
+}
+
+footer i {
+    color: #999;
+    margin-left: 10px;
+}
+
+@media screen and (max-width: 1200px) {
+    footer {
+        height: 550px;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    footer {
+        height: 500px;
+    }
+
+    footer h1 {
+        margin: 30px 0px;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    footer {
+        background-size: 150% 150%;
+        background-repeat: no-repeat;
+        background-position: 0px -400px;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    footer {
+        background-position: 0px -700px;
+        background-size: 200% 200%;
+        background-repeat: no-repeat;
+    }
+}
+@media screen and (max-width: 600px) {
+    footer {
+        background-size: 300% 200%;
+        background-repeat: no-repeat;
+    }
+}
+@media screen and (max-width: 500px) {
+    footer {
+        background-size: 400% 200%;
+        background-repeat: no-repeat;
+    }
+}
+@media screen and (max-width: 400px) {
+    footer {
+        background-size: 500% 200%;
+        background-repeat: no-repeat;
+    }
+}
