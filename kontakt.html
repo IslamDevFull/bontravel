@@ -39,9 +39,12 @@
                     </div>
                     <div class="drop">
                         <p>Звоните по номеру:</p>
-                        <h4><a href="tel: +998909940211"><i style="font-size: 25px;" class="fa fa-phone" aria-hidden="true"></i> +998(90) 994-02-11</a></h4>
-                        <h4><a href="tel: +998998720229"><i style="font-size: 25px;" class="fa fa-phone" aria-hidden="true"></i> +998(99) 872-02-29</a></h4>
-                        <h4><a href="tel: +998712357906"><i style="font-size: 25px;" class="fa fa-phone" aria-hidden="true"></i> +998(71) 235-79-06</a></h4>
+                        <h4><a href="tel: +998909940211"><i style="font-size: 25px;" class="fa fa-phone"
+                                    aria-hidden="true"></i> +998(90) 994-02-11</a></h4>
+                        <h4><a href="tel: +998998720229"><i style="font-size: 25px;" class="fa fa-phone"
+                                    aria-hidden="true"></i> +998(99) 872-02-29</a></h4>
+                        <h4><a href="tel: +998712357906"><i style="font-size: 25px;" class="fa fa-phone"
+                                    aria-hidden="true"></i> +998(71) 235-79-06</a></h4>
                     </div>
                     <div class="drop">
                         <p>Для писем и предложений</p>
@@ -69,7 +72,8 @@
             <p data-google-lang="ru">RU</p>
             <p data-google-lang="en">ENG</p>
         </div>
-        <div class="translateDrop"><i onclick="document.getElementById('translate2').classList.toggle('show')" class="fa fa-language" aria-hidden="true"></i>
+        <div class="translateDrop"><i onclick="document.getElementById('translate2').classList.toggle('show')"
+                class="fa fa-language" aria-hidden="true"></i>
             <div class="translate2" id="translate2">
                 <p data-google-lang="uz">UZ</p>
                 <p data-google-lang="ru">RU</p>
@@ -178,31 +182,32 @@
         <h1>Мы поможем вам подобрать тур</h1>
         <p>В течении 10 минут, наш менеджер свяжется с Вами</p>
         <div class="formBox">
-            <form action="">
-                <input type="text" placeholder="*Ваше имя :">
-                <input type="number" placeholder="*Телефон :">
-                <textarea placeholder="Комментарии :"></textarea>
-                <button>ОТПРАВИТЬ</button>
+            <form action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="ee2684c0-d47a-4618-a1a9-7f57957f2fb3">
+                <input type="text" name="name" placeholder="*Ваше имя :">
+                <input type="number" name="tel" placeholder="*Телефон :">
+                <textarea name="message" placeholder="Комментарии :"></textarea>
+                <button type="submit">ОТПРАВИТЬ</button>
             </form>
         </div>
     </section>
     <!-- -------------------------------------------- Footer ------------------------------------------------ -->
     <footer>
-            <h1>Мы всегда на связи</h1>
-            <p>Телефон горячей линии:</p>
-            <h2><a href="tel: +998909940211">+998(90) 994-02-11</a></h2>
-            <h2><a href="tel: +998998720229">+998(99) 872-02-29</a></h2>
-            <h2><a href="tel: +998712357906">+998(71) 235-79-06</a></h2>
-            <a
+        <h1>Мы всегда на связи</h1>
+        <p>Телефон горячей линии:</p>
+        <h2><a href="tel: +998909940211">+998(90) 994-02-11</a></h2>
+        <h2><a href="tel: +998998720229">+998(99) 872-02-29</a></h2>
+        <h2><a href="tel: +998712357906">+998(71) 235-79-06</a></h2>
+        <a
             href="https://accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fmail.google.com%2Fmail%2F&ifkv=Ab5oB3r-rJghrWGuz03u9j6XMf7U-lSop2vs3NJ1QD2L0iydOPBZwTJqAUHCqXv94T_qJgJRqV-NQA&rip=1&sacu=1&service=mail&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-987721400%3A1723878073996051&ddm=0">bontraveluz@gmail.com</a>
-            <i class="fa fa-telegram fa-lg" aria-hidden="true"></i>
-            <i class="fa fa-instagram fa-lg" aria-hidden="true"></i>
-            <p style="margin-top: 20px;">Адрес офиса:</p>
-            <h3>Узбекистан, 100035, Ташкент, Юнусабадский район, ул. НИЁЗБЕК ЙУЛИ, 1/6, офис 11</h3>
+        <i class="fa fa-telegram fa-lg" aria-hidden="true"></i>
+        <i class="fa fa-instagram fa-lg" aria-hidden="true"></i>
+        <p style="margin-top: 20px;">Адрес офиса:</p>
+        <h3>Узбекистан, 100035, Ташкент, Юнусабадский район, ул. НИЁЗБЕК ЙУЛИ, 1/6, офис 11</h3>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/js-cookie@2/src/js.cookie.min.js"></script>
-	<script src="Jquery/google-translate.js"></script>
-	<script src="//translate.google.com/translate_a/element.js?cb=TranslateInit"></script>
+    <script src="Jquery/google-translate.js"></script>
+    <script src="//translate.google.com/translate_a/element.js?cb=TranslateInit"></script>
     <script>
         var header1 = new Typed('#header1', {
             strings: [
